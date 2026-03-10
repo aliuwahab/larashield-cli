@@ -1,0 +1,23 @@
+[
+ {
+  "RuleID": "gitlab-ptt",
+  "Description": "Found a GitLab Pipeline Trigger Token, potentially compromising continuous integration workflows and project security.",
+  "StartLine": 128,
+  "EndLine": 128,
+  "StartColumn": 19,
+  "EndColumn": 64,
+  "Match": "glptt-c56f68c3e56a401ec926834b83604b18e3314bd9",
+  "Secret": "glptt-c56f68c3e56a401ec926834b83604b18e3314bd9",
+  "File": "app/Services/ManagedPushService.php",
+  "SymlinkFile": "",
+  "Commit": "1517d1b0d21109ebbf5f773d578746ddbd093e60",
+  "Link": "https://gitlab.com/findock/php/aria/blob/1517d1b0d21109ebbf5f773d578746ddbd093e60/app/Services/ManagedPushService.php#L128",
+  "Entropy": 4.083587,
+  "Author": "Jorrit Droogsma",
+  "Email": "jorrit@findock.com",
+  "Date": "2025-07-28T08:53:04Z",
+  "Message": "SI-30855 intermediate commit",
+  "Tags": [],
+  "Fingerprint": "1517d1b0d21109ebbf5f773d578746ddbd093e60:app/Services/ManagedPushService.php:gitlab-ptt:128"
+ }
+]

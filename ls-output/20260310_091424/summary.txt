@@ -1,0 +1,42 @@
+LaravelShield CLI Scan Summary
+====================================
+Project:    /Users/aliuwahab/Code/aria
+Scanned:    2026-03-10 09:14:44
+Duration:   20s
+Excluded:   vendor node_modules storage bootstrap/cache public/build *.min.js .git
+
+RESULTS
+-------
+Trivy (SCA - Dependencies):
+  CRITICAL: 0
+  HIGH:     3
+  MEDIUM:   5
+  LOW:      2
+  TOTAL:    10
+
+Semgrep (SAST - Static Analysis):
+  ERROR:    0
+  WARNING:  0
+  INFO:     0
+  TOTAL:    0
+
+Gitleaks (Secrets Detection):
+  TOTAL:    1
+
+GRAND TOTAL: 11 findings
+
+OUTPUT FILES
+------------
+  Raw JSON files: ./ls-output/20260310_091424/
+  - trivy-raw.json    (dependency CVEs)
+  - semgrep-raw.json  (static analysis)
+  - gitleaks-raw.json (secrets)
+  - summary.txt       (this file)
+
+NEXT STEPS
+----------
+1. Review CRITICAL and HIGH findings first
+2. For each finding, decide: real issue or false positive?
+3. Note any Laravel-specific patterns Semgrep missed
+   (these become custom LaravelShield rules)
+4. Run: cat ./ls-output/20260310_091424/trivy-raw.json | jq '.Results[].Vulnerabilities[]? | {id:.VulnerabilityID, pkg:.PkgName, severity:.Severity, fix:.FixedVersion}'
