@@ -26,3 +26,5 @@ ls-output/
 .env
 .env.*
 !.env.example
+
+/ls-output
