@@ -303,6 +303,6 @@ MIT — free to use, modify, and distribute. See [LICENSE](LICENSE) for details.
 
 ## Author
 
-Built by [Aliu Wahab](https://github.com/gbeilawaliu) — Senior Laravel Developer and PhD candidate researching healthcare data systems at the University of Groningen.
+Built by [Gbeila Aliu Wahab](https://github.com/gbeilawaliu) — Senior Laravel Developer and PhD candidate researching healthcare data systems at the University of Groningen.
 
 > *"The tools are expensive. A small, simple tool can be useful."*
