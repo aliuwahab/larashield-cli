@@ -1,0 +1,28 @@
+# LaravelShield CLI — .gitignore
+
+# Scan output — never commit scan results (may contain sensitive finding details)
+ls-output/
+
+# Gitleaks temp ignore files
+.gitleaksignore
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.*
+!.env.example
